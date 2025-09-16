@@ -1,0 +1,27 @@
+<style>
+    div{
+        background-color: rgb(251, 249, 249);
+        width: 100px;
+        height: 100px;
+        transition: 5s;
+    }
+
+    .width{
+        width: 200px;
+    }
+</style>
+
+<div id="box">Box</div>
+<button onclick="change()">Change</button>
+
+<script>
+    var box=document.getElementById("box")
+
+function change()
+{
+    box.style.backgroundColor="pink"
+    box.setAttribute("class","width")
+    
+}
+
+</script>
